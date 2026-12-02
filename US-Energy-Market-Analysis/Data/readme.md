@@ -1,4 +1,4 @@
-### Datasets
+# Datasets
 
 - [Electricity Generation and Fuel Consumption Data](Data/)
 - [Power Plant Location Data](Data/)
